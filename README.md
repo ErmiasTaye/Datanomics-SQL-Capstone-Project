@@ -1,3 +1,7 @@
+1
+2
+3
+
 DVD Rental Database — SQL Capstone Project
 
 A comprehensive SQL project demonstrating Data Definition Language (DDL), Data Manipulation Language (DML), and Data Query Language (DQL) operations using a PostgreSQL DVD rental database schema.
